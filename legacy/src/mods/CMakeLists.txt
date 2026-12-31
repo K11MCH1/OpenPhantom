@@ -414,6 +414,16 @@ add_engine_fix(camera_handback_fix
     handback_rule.c
 )
 
+# Toggles between the authored 1999 camera (overhead follow and room-fixed corners) and a
+# behind-the-back third-person camera with world raycast wall collision, mapped to Select.
+add_engine_fix(third_person_camera
+    dll_main.c
+    third_person_camera.c
+    third_person_sites.c
+    third_person_rule.c
+)
+target_link_libraries(third_person_camera PRIVATE xinput)
+
 # Christmas snow: flakes falling around the camera and a white layer on the floors that face up,
 # behind one switch that is off unless the ini says 1; in a multiplayer session each player turns
 # it on for their own screen. The arithmetic is snow_field.c and has a unit test; the rest is

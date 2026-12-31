@@ -96,9 +96,10 @@ void pad_input_install(void)
         text_format(open_words, sizeof open_words, "%s", OPEN_DEFAULT);
     }
     st.open_buttons = pad_buttons_named(open_words);
-    if (st.open_buttons == 0) {
+    if (st.open_buttons == 0 && _stricmp(open_words, "none") != 0) {
         log_warning("pad: PadOpenButtons=%s names no button this reads (A B X Y LB RB LS RS View "
-                    "Menu Up Down Left Right), so %s is used", open_words, OPEN_DEFAULT);
+                    "Select Menu Up Down Left Right, or none), so %s is used", open_words,
+                    OPEN_DEFAULT);
         st.open_buttons = pad_buttons_named(OPEN_DEFAULT);
         text_format(open_words, sizeof open_words, "%s", OPEN_DEFAULT);
     }

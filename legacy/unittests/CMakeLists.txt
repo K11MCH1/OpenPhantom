@@ -4198,3 +4198,6 @@ add_unit_test(mp_live_clock multiplayer multiplayer/mp_live_clock.c)
 
 # What the version file from the network may say, which page it may open, and who is told.
 add_unit_test(update_rule update_notice update_notice/update_rule.c)
+
+# Behind-the-back third-person toggle rules, raycast wall clamping, and exact view->offset solve.
+add_unit_test(third_person_camera third_person_camera third_person_camera/third_person_rule.c)

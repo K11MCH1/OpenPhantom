@@ -12,7 +12,7 @@
 #define PAD_BUTTON_DPAD_LEFT      0x0004u
 #define PAD_BUTTON_DPAD_RIGHT     0x0008u
 #define PAD_BUTTON_START          0x0010u
-#define PAD_BUTTON_BACK           0x0020u   /* View on an Xbox One pad, Back on a 360 pad */
+#define PAD_BUTTON_BACK           0x0020u   /* View, Back or Select */
 #define PAD_BUTTON_LEFT_THUMB     0x0040u   /* the sticks pressed in */
 #define PAD_BUTTON_RIGHT_THUMB    0x0080u
 #define PAD_BUTTON_LEFT_SHOULDER  0x0100u
@@ -22,8 +22,9 @@
 #define PAD_BUTTON_X              0x4000u
 #define PAD_BUTTON_Y              0x8000u
 
-/* The button bits a setting's words name, "LS RS", "View", "LB+RB", case aside. A word that names
- * none is dropped. Names: A B X Y LB RB LS RS View Menu Back Start Up Down Left Right. */
+/* The button bits a setting's words name, "LS RS", "View", "Select", "LB+RB", case aside. A word
+ * that names none is dropped. Names: A B X Y LB RB LS RS View Menu Back Select Start Up Down Left
+ * Right. */
 uint32_t pad_buttons_named(const char *words);
 
 #endif /* OPENPHANTOM_PAD_BUTTONS_H */

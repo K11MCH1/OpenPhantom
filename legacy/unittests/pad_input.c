@@ -48,8 +48,9 @@ int main(void)
 
     ut_section("the opening buttons by name");
     ut_check(pad_buttons_named("View") == PAD_BUTTON_BACK &&
-             pad_buttons_named("back") == PAD_BUTTON_BACK,
-             "View and Back are the same button, case aside");
+             pad_buttons_named("back") == PAD_BUTTON_BACK &&
+             pad_buttons_named("Select") == PAD_BUTTON_BACK,
+             "View, Back and Select are the same button, case aside");
     ut_check(pad_buttons_named("LS RS") == (PAD_BUTTON_LEFT_THUMB | PAD_BUTTON_RIGHT_THUMB) &&
              pad_buttons_named("lb+rb") ==
                  (PAD_BUTTON_LEFT_SHOULDER | PAD_BUTTON_RIGHT_SHOULDER),

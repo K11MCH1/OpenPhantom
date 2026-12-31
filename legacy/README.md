@@ -50,6 +50,7 @@ included here or distributed with this project.
 | `crash_report` | On a crash: exception code, address, module, registers and the engine frames from the stack |
 | `sound_lifetime_fix` | Stops a pinned voice keeping the address of a local whose function has returned, which crashed a load made with blaster bolts in flight. Background sounds that lack their loop setting no longer stop and start again |
 | `camera_handback_fix` | Gives the camera back after a conversation that took it and never returned it |
+| `third_person_camera` | Toggles between the authored perspective and a behind-the-back third-person camera with wall collision, mapped to the controller's Select button |
 | `snow_mode` | Christmas snow, falling around the camera and lying on the floors, behind one switch that is off by default; in multiplayer each player turns it on for themselves |
 | `santa_hats` | A Santa hat on every character's head, built in code and following animation and cutscenes, behind one switch that is off by default; in multiplayer each player turns it on for themselves |
 | `snowballs` | Grenades, thermal detonators and Gungan energy balls are snowballs on the ground, in the hand, on the status bar and in flight, and burst into snow with sounds to match, behind one switch that is off by default; they hurt as much as grenades, and in multiplayer each player turns it on to see it |
